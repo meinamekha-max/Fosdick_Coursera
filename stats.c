@@ -1,6 +1,20 @@
 #include <stdio.h>
 #include "stats.h"
+unsigned char find_maximum(unsigned char *array, unsigned int length)
+{
+    unsigned char max = array[0];
+    unsigned int i;
 
+    for (i = 1; i < length; i++)
+    {
+        if (array[i] > max)
+        {
+            max = array[i];
+        }
+    }
+
+    return max;
+}
 unsigned char find_minimum(unsigned char *array, unsigned int length) {
     unsigned char min = array[0];
     for (unsigned int i = 1; i < length; i++) {
